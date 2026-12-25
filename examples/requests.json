@@ -1,0 +1,49 @@
+{
+  "seo-keyword-metrics": {
+    "keywords": [
+      "portable espresso maker",
+      "travel coffee maker"
+    ],
+    "language": "en",
+    "market": "US"
+  },
+  "seo-keyword-intent": {
+    "keywords": [
+      "portable espresso maker",
+      "travel coffee maker"
+    ],
+    "language": "en"
+  },
+  "seo-serp": {
+    "keyword": "portable espresso maker",
+    "market": "US",
+    "language": "en",
+    "limit": 5
+  },
+  "seo-domain-ranked-keywords": {
+    "target": "nespresso.com",
+    "limit": 5
+  },
+  "seo-page-evidence": {
+    "url": "https://www.nespresso.com/"
+  },
+  "seo-backlink-overview": {
+    "target": {
+      "kind": "DOMAIN",
+      "target": "nespresso.com"
+    }
+  },
+  "seo-ai-top-cited-domains": {
+    "target": [
+      {
+        "kind": "KEYWORD",
+        "keyword": "portable espresso maker"
+      }
+    ],
+    "platform": "chat_gpt",
+    "limit": 5
+  },
+  "seo-advertiser-search": {
+    "query": "Nespresso"
+  }
+}
